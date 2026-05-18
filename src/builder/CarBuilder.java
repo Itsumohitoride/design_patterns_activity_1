@@ -48,7 +48,7 @@ public class CarBuilder implements Builder{
     @Override
     public Builder setGps(String gps) {
         this.gps = gps;
-        return null;
+        return this;
     }
 
     public Car getCar() {
