@@ -1,17 +1,13 @@
 package builder;
 
-import java.util.Objects;
-import java.util.stream.Collectors;
-import java.util.stream.Stream;
-
 public class Car {
-    private String motor;
-    private String color;
-    private String tires;
-    private String soundSystem;
-    private String interiors;
-    private String sunroof;
-    private String gps;
+    private final String motor;
+    private final String color;
+    private final String tires;
+    private final String soundSystem;
+    private final String interiors;
+    private final String sunroof;
+    private final String gps;
 
     public Car(String motor, String color, String tires, String soundSystem, String interiors, String sunroof, String gps){
         this.motor = motor;
