@@ -1,7 +1,7 @@
 package builder;
 
 public class Director {
-    public void contructorSimpleCarWithAll(Builder builder) {
+    public void constructSimpleCarWithAll(Builder builder) {
         builder.setMotor("Simple motor")
                 .setColor("Simple color")
                 .setTires("Simple tires")
@@ -11,7 +11,7 @@ public class Director {
                 .setGps("Simple GPS");
     }
 
-    public void contructorCheapCar(Builder builder) {
+    public void constructCheapCar(Builder builder) {
         builder.setMotor("Cheap motor")
                 .setColor("Cheap color")
                 .setTires("Cheap tires")
