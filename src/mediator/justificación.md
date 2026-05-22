@@ -1,0 +1,5 @@
+# Justificación ejercicio 
+
+Para el ejericio numero tres el problema se presenta como usuarios de un chat grupal que necesitan comunicarse entre si, la idea es que el sistema sea mantenible y eficiente. Tambien se pide que los usuarios no mantengan referencias directas a los otros usuarios, lo que produce un acoplamiento. Para solucionar este problema decidimos usar el patrón mediator, el cual es un patrón de comportamiento. Con este patron solucionamos el problema de que los suarios tengan que "conocerce" entre si y solo conozcan al mediador, el cual centraliza toda la lógica de distribución. 
+
+En este problema, el patrón observer parece una buena solución porque el ejercicio parece que tiene "emisores" y "receptores" pero el patrón observer el usuario notificaria a sus observadores y en el problema la comunicación es de muchos a muchos, cualquier usuario puedes comunicarse con los demas, ademas en el patrón observer cada usuario gestionaria su propia lista de suscriptores, lo que vuelve al problema de que cada usuario conoce a los demas.
