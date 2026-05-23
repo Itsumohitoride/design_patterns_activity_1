@@ -1,0 +1,5 @@
+# Justificación ejercicio 2
+
+En este ejercicio tenemos dos "componentes" el tipo de notificación y la propia plataforma. Si utilizamos herencia terminariamos con clases anidadas y que no es lo ideal en este caso. Utilizando el patrón bridge podemos separar estos componentes en dos jerarquías independientes y que se puedan combinar de diferentes maneras sin necesidad de modificar el código de los componentes. Como tenemos una abastracción (los tipos de notificaciones) y una implementación (en qué plataforma vamos a mostrar la notificación) por medio de la composición podemos reemplazar la herencia, con esto logramos que si el día de mañana agregamos una nueva plataforma o tipo de notificación solo debemos crear una nueva implementación o abastracción sin necesidad de modificar el código existente. 
+
+Para este ejercicio descartamos el patrón adapter ya que este nos da la posibilidad de conectar interfaces incompatibles que ya deberian existir pero en este caso estamos "construyendo" el sistema desde cero, no estamos adaptando algo existente.
